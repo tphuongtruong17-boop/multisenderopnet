@@ -1,0 +1,23 @@
+{
+  "name": "opnet-multisender",
+  "version": "1.0.0",
+  "description": "MultiSender smart contract on OP_NET (Bitcoin L1 smart contracts)",
+  "private": true,
+  "scripts": {
+    "build": "asc src/index.ts --config asconfig.json --target release",
+    "build:debug": "asc src/index.ts --config asconfig.json --target debug",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "clean": "rm -rf build/"
+  },
+  "dependencies": {
+    "@btc-vision/as-bignum": "^1.0.0",
+    "@btc-vision/btc-runtime": "^1.10.12"
+  },
+  "devDependencies": {
+    "@btc-vision/unit-test-framework": "^1.0.0",
+    "assemblyscript": "^0.27.0",
+    "jest": "^29.0.0",
+    "typescript": "^5.3.0"
+  },
+  "type": "module"
+}
